@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Student Registration</h1>
+    <form id="regForm">
+      <div class="field">
+        <label>Roll Number</label>
+        <input type="text" id="rollNumber" maxlength="9" required>
+        <span class="error" id="rollErr"></span>
+      </div>
+      <div class="field">
+        <label>Full Name</label>
+        <input type="text" id="fullName" maxlength="30" required>
+        <span class="error" id="nameErr"></span>
+        <small id="charCount">0/30 characters used</small>
+      </div>
+      <div class="field">
+        <label>Date of Birth</label>
+        <input type="date" id="dob" required>
+        <span class="error" id="dobErr"></span>
+      </div>
+      <div class="field">
+        <label>Email ID</label>
+        <input type="text" id="email" required>
+        <span class="error" id="emailErr"></span>
+      </div>
+      <div class="field">
+        <label>Password</label>
+        <input type="password" id="password" required>
+        <span class="error" id="passErr"></span>
+        <label class="toggle"><input type="checkbox" id="showPass"> Show Password</label>
+      </div>
+      <button type="submit">Register</button>
+      <p id="msg"></p>
+    </form>
+    <button id="viewBtn">View All Students</button>
+    <div id="tableContainer"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
